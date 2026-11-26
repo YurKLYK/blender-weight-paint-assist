@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "wp_bone_assist"
+version = "1.0.0"
+name = "ウェイトペイント支援"
+tagline = "編集中のボーンと選択頂点のウェイトを表示"
+maintainer = "Weight Paint Assist contributors"
+type = "add-on"
+tags = ["Paint", "Rigging"]
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
